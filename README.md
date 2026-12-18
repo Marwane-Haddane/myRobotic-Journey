@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Hero.svg" width="100%" alt="Marwane Haddane"/>
+</p>
+
 # 🚀 Robotics-X RoboGenius
 
 > ⚡ A futuristic collection of Arduino,esp32,raspberryPi & AI robotics projects
